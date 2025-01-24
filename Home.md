@@ -2,7 +2,7 @@
 |:--------------------------------------: |:----| 
 |**Group Number**|     |                        
 |**Project title** |    |                       
-|Author 1 name|         |                 
+|Mikko Lempinen|         |                 
 |Author 2 name|         |                
 |Author 3 name|         |                   
 |Author 4 name|         |                               
