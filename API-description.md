@@ -100,7 +100,7 @@ This section is important because it outlines the concepts that you will later i
 
 :pencil2: The API allows users to place food orders and restaurant managers to modify their online menus. 
 
-The database includes all available menu items. Each `Menu Item` has a `Price`, `Image` of the item, and a `Description`. 
+The database includes all available menu items. Each `Menu Item` has a `Price`, `Image` of the item, and a possibly a `Description`. 
 
 Users can place food orders to specific restaurants and specify if they want a home delivery or table service at the restaurant.
 
