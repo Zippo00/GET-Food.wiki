@@ -106,7 +106,7 @@ Users can place food orders to specific restaurants and specify if they want a h
 
 Restaurant managers have authenticated privileges to modify the database. 
 
-[[https://github.com/Zippo00/GET-Food/wiki-content/imgs/GET-Food.png]]
+[[https://github.com/Zippo00/GET-Food/blob/main/wiki-content/imgs/GET-Food.png]]
 ---
 
 ## API uses
