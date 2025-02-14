@@ -61,9 +61,13 @@ A really short version of an overview for the RESTful Web API could be:
 ---
 
 :pencil2: The restaurant menu Web API (Project name Northern Light) offers restaurant chains the capability to digitize their food ordering systems. With the API, restaurant managers can add their menu items into a chain-wide database and delete menu items from the database on-demand. 
+
 The API will serve these menu items onto a web-based user interface, which hungry customers can utilize to place food orders from their mobile phone. The interface allows customers to make delivery orders and table orders at a specific restaurant as they choose.
+
 Individual restaurants will have an auxiliary service that lets the restaurant personnel know and inspect any food orders made to that specific restaurant.
+
 A practical example of the APIs usage would be: Jack and Jill walk into a restaurant. They fire up an app or a web browser on their mobile phones and can look at the restaurant menu with descriptions and images of different menu items. They place their individual orders through the web-based interface, including their table number, and the restaurant personnel will receive the order. The restaurant personnel will prepare the order and serve it right to Jack and Jill’s table.
+
 Another example would be: Jack has a fever and is stuck at home and hungry. He remembers the awesome food and customer experience he had at the restaurant from the previous example, and wants the same food for comfort. Jack fires up the same app or web browser interface and places the order, this time specifying a home delivery to his address. The restaurant personnel receive the order, prepare the food, and have the food delivered to Jack’s home.
 
 
