@@ -123,7 +123,7 @@ Describe at least one client and one service that could use your Web API. You mu
 
 ---
 
-:pencil2: *Write your text here*
+:pencil2: Any restaurant chain, such as McDonald’s _(note that they already most likely have this implemented)_, could use our Web API service. The functionality should be self-explanatory from previous sections, but in essence, Mickey D’s could utilize our Web API to serve their menu items to their web interface, and use our Web API to receive customer orders to their specific restaurants.
 
 
 
