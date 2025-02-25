@@ -77,16 +77,25 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 ---
 
-:pencil2: *The table can have the following structure*
+:pencil2: *Table Item*
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
-||||||| 
+|id|Integer|>0|Identifier of an item|no default, unique, not nullable|primary key| 
+|name|varchar(32)|any|the name of a food item|not nullable|-| 
+|price|Float|>=0|the price of an item|not nullable|-| 
+|description|varchar(256)|any|the item's description|nullable|-| 
 
-:pencil2: *Do not forget to include a diagram presenting the relations*
+:pencil2: *Table Image*
+
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:-------:|:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|id|Integer|>0|identifier|no default, unique, not nullable|primary key| 
+|data|not sure|-|-|not nullable|-| 
+|item|Integer|>0|identifier of the images corresponding item|not nullable|foreign key (item_id)| 
 
 ---
 
