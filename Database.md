@@ -77,7 +77,8 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 ---
 
-:pencil2: *Table Item*
+*Table Item*
+In this table the food items, which the restaurant wants to display on the website are stored and with them is the corresponding information, except their images.
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
@@ -87,17 +88,23 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |price|Float|>=0|the price of an item|not nullable|-| 
 |description|varchar(256)|any|the item's description|nullable|-| 
 
-:pencil2: *Table Image*
-
+*Table Image*
+In this table the corresponding images of an item are stored, with their name and data, while this is a one to many (1:n / 0..1 - *) relationship.
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:-------:|:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|Integer|>0|identifier|no default, unique, not nullable|primary key| 
-|data|not sure|-|-|not nullable|-| 
+|data|BLOB|-|-|not nullable|-| 
 |item|Integer|>0|identifier of the images corresponding item|not nullable|foreign key (item_id)| 
 
----
+_Note_: For now, it is, as seen in the ORM-Diagramms not voluntary for an item to have a corresponding image. 
+
+*ORM-Diagramm*
+
+![image](https://github.com/user-attachments/assets/5ad82340-d73c-4def-987d-f791d3372ab8)
+
+--- 
 
 ## Database implementation
 <details>
