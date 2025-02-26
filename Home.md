@@ -3,7 +3,7 @@
 |**Group Number**|     |                        
 |**Project title** |    |                       
 |Mikko Lempinen|         |                 
-|Author 2 name|         |                
+|Lukas Hoffmann|                
 |Author 3 name|         |                   
 |Author 4 name|         |                               
 |Evaluation mode |      |                   
