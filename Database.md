@@ -97,7 +97,8 @@ In this table the corresponding images of an item are stored, with their name an
 |:-------:|:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|Integer|>0|identifier|no default, unique, not nullable|primary key| 
-|data|BLOB|-|-|not nullable|-| 
+|name|varchar(32)|any|the images name|not nullable|-| 
+|data|BLOB|-|the binary data of the image|not nullable|-| 
 |item|Integer|>0|identifier of the images corresponding item|not nullable|foreign key (item_id);ON DELETE CASCADE| 
 
 _Note_: For now, it is, as seen in the ORM-Diagramms not voluntary for an item to have a corresponding image. 
