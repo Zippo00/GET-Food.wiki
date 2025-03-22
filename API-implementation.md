@@ -50,16 +50,19 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 </details>
 
----
+|  Resource name         | Resource url                 | Resource description                                    | Supported Methods             | Implemented |
+|:----------------------:|:----------------------------:|:------------------------------------------------------:|:------------------------------:|:-----------:|
+| Welcome                | `/`                          | Welcome message root endpoint                          | `GET`                          | ✅           |
+| Items                 | `/items/`                    | Retrieve or create food items                          | `GET`, `POST`                  | ✅           |
+| Single Item           | `/items/{item_id}`           | Access, update, or delete a specific item              | `GET`, `PUT`, `DELETE`         | ✅           |
+| Images                | `/images/`                   | Upload and list images linked to items                 | `GET`, `POST`                  | ✅           |
+| Single Image          | `/images/{image_id}`         | Retrieve or delete a specific image                    | `GET`, `DELETE`                | ✅           |
+| Orders                | `/orders/`                   | Create a new order or list all orders                  | `GET`, `POST`                  | ✅           |
+| Order Items           | `/order-items/`              | Add item(s) to an order                                | `POST`                         | ✅           |
+| Order Items by Order  | `/order-items/{order_id}`    | Get all items associated with a specific order         | `GET`                          | ✅           |
+| Order Status          | `/order-status/`             | Add a new status to an order                           | `POST`                         | ✅           |
+| Order Status History  | `/order-status/{order_id}`   | Get all status updates for a specific order            | `GET`                          | ✅           |
 
-:pencil2: *List your resources here. You can use the table below for listing resources. You can also list unimplemented resources if you think they are worth mentioning*
-
-|  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
-|:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|Resource Name 1       |              |                      |                      |             |
-|Resource Name 2       |              |                      |                      |             |
-
----
 
 ## Basic implementation
 <details>
