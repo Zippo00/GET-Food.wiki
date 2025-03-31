@@ -99,9 +99,42 @@ In this table the corresponding images of an item are stored, with their name an
 |id|varchar(36)|[UUID](https://datatracker.ietf.org/doc/html/rfc4122) of version 4|identifier|no default, unique, not nullable|primary key| 
 |name|varchar(32)|any|the images name|not nullable|-| 
 |data|BLOB|-|the binary data of the image|not nullable|-| 
-|item|varchar(36)|[UUID](https://datatracker.ietf.org/doc/html/rfc4122) of version 4|Identifier of an item|default random value, unique, not nullable|foreign key (item_id);ON DELETE/UPDATE CASCADE| 
+|item_id|varchar(36)|[UUID](https://datatracker.ietf.org/doc/html/rfc4122) of version 4|Identifier of an item|default random value, unique, not nullable|foreign key (item_id);ON DELETE/UPDATE CASCADE| 
 
-_Note_: For now, it is, as seen in the ORM-Diagramms not voluntary for an item to have a corresponding image. 
+*Table Order*
+
+In this the information of the corresponding orders is stored.
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:-------:|:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|id|varchar(36)|[UUID](https://datatracker.ietf.org/doc/html/rfc4122) of version 4|identifier|no default, unique, not nullable|primary key| 
+|customer_name|varchar(64)|any|the costumers name|not nullable|-| 
+|created_at|DateTime|-|the binary data of the image|not nullable|-| 
+
+*Table Order_status*
+
+In this table the corresponding images of an item are stored, with their name and data, while this is a one to many (1:n / 0..1 - *) relationship.
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:-------:|:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|id|varchar(36)|[UUID](https://datatracker.ietf.org/doc/html/rfc4122) of version 4|identifier|no default, unique, not nullable|primary key| 
+|order_id|varchar(36)|[UUID](https://datatracker.ietf.org/doc/html/rfc4122) of version 4|identifier of corr order|no default, unique, not nullable|foreign key (order_id); ON DELETE/UPDATE CASCADE| 
+|customer_name|varchar(64)|any|the costumers name|not nullable|-| 
+|created_at|DateTime|-|the binary data of the image|not nullable|-| 
+
+*Table Orderitem*
+
+In this table the corresponding images of an item are stored, with their name and data, while this is a one to many (1:n / 0..1 - *) relationship.
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:-------:|:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|id|varchar(36)|[UUID](https://datatracker.ietf.org/doc/html/rfc4122) of version 4|identifier|no default, unique, not nullable|primary key|
+|item_id|varchar(36)|[UUID](https://datatracker.ietf.org/doc/html/rfc4122) of version 4|identifier of corr order|no default, unique, not nullable|foreign key (item_id); ON DELETE/UPDATE CASCADE| 
+|order_id|varchar(36)|[UUID](https://datatracker.ietf.org/doc/html/rfc4122) of version 4|identifier of corr order|no default, unique, not nullable|foreign key (order_id); ON DELETE/UPDATE CASCADE| 
+|customer_name|varchar(64)|any|the costumers name|not nullable|-| 
 
 *ORM-Diagramm*
 
