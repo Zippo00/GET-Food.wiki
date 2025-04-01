@@ -86,7 +86,7 @@ In this table the food items, which the restaurant wants to display on the websi
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|varchar(36)|[UUID](https://datatracker.ietf.org/doc/html/rfc4122) of version 4|Identifier of an item|default random value, unique, not nullable|primary key| 
 |name|varchar(32)|any|the name of a food item|not nullable|-| 
-|price|Float|>=0|the price of an item|not nullable|-| 
+|price|Float|-|the price of an item|not nullable|-| 
 |description|varchar(256)|any|the item's description|nullable|-| 
 
 *Table Image*
