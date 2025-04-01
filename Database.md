@@ -99,7 +99,7 @@ In this table the corresponding images of an item are stored, with their name an
 |id|varchar(36)|[UUID](https://datatracker.ietf.org/doc/html/rfc4122) of version 4|identifier|no default, unique, not nullable|primary key| 
 |name|varchar(32)|any|the images name|not nullable|-| 
 |data|BLOB|-|the binary data of the image|not nullable|-| 
-|item_id|varchar(36)|[UUID](https://datatracker.ietf.org/doc/html/rfc4122) of version 4|Identifier of an item|no default, not nullable|foreign key (item_id);ON DELETE/UPDATE CASCADE| 
+|item_id|varchar(36)|[UUID](https://datatracker.ietf.org/doc/html/rfc4122) of version 4|Identifier of an item|no default, not nullable|foreign key (item.id);ON DELETE/UPDATE CASCADE| 
 
 *Table Order*
 
@@ -120,7 +120,7 @@ In this table the status changes of an order are stored. This is a one to many (
 |:-------:|:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|varchar(36)|[UUID](https://datatracker.ietf.org/doc/html/rfc4122) of version 4|identifier|random default, unique, not nullable|primary key| 
-|order_id|varchar(36)|[UUID](https://datatracker.ietf.org/doc/html/rfc4122) of version 4|identifier of corr order|no default, not nullable|foreign key (order_id); ON DELETE/UPDATE CASCADE| 
+|order_id|varchar(36)|[UUID](https://datatracker.ietf.org/doc/html/rfc4122) of version 4|identifier of corr order|no default, not nullable|foreign key (order.id); ON DELETE/UPDATE CASCADE| 
 |status|varchar(64)|"pending"/"completed"/"shipped"/"cancelled"|the status change of the order|not nullable|-| 
 |updated_at|DateTime|-|the time, where the status change happened|default: current time|-| 
 
@@ -132,8 +132,8 @@ This table links an order and it's items together. This is a many to one (n:1) r
 |:-------:|:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|varchar(36)|[UUID](https://datatracker.ietf.org/doc/html/rfc4122) of version 4|identifier|random default value, unique, not nullable|primary key|
-|order_id|varchar(36)|[UUID](https://datatracker.ietf.org/doc/html/rfc4122) of version 4|identifier of corr order|not nullable|foreign key (order_id); ON DELETE/UPDATE CASCADE| 
-|item_id|varchar(36)|[UUID](https://datatracker.ietf.org/doc/html/rfc4122) of version 4|identifier of ordered item|not nullable|foreign key (item_id); ON DELETE/UPDATE CASCADE| 
+|order_id|varchar(36)|[UUID](https://datatracker.ietf.org/doc/html/rfc4122) of version 4|identifier of corr order|not nullable|foreign key (order.id); ON DELETE/UPDATE CASCADE| 
+|item_id|varchar(36)|[UUID](https://datatracker.ietf.org/doc/html/rfc4122) of version 4|identifier of ordered item|not nullable|foreign key (item.id); ON DELETE/UPDATE CASCADE| 
 |quantity|Integer|>0|the items quantity|default: 1, not nullable|-| 
 
 *ORM-Diagramm*
