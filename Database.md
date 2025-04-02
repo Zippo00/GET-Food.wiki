@@ -138,7 +138,7 @@ This table links an order and it's items together. This is a many to one (n:1) r
 
 *ORM-Diagramm*
 
-![ORM Diagramm](https://github.com/Zippo00/GET-Food/blob/main/wiki-content/imgs/orm_webproject.png)
+![ORM-Diagramm](https://github.com/Zippo00/GET-Food/blob/main/wiki-content/imgs/orm_getFood.png)
 
 --- 
 
