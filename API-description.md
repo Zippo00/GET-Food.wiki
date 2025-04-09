@@ -162,7 +162,7 @@ It all starts from search.”. As well as by taking a look at the API parameters
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|DL1|Mikko Lempinen|~2hours| 
 |||| 
 |||| 
 |||| 
