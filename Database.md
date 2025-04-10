@@ -121,7 +121,7 @@ In this table the status changes of an order are stored. This is a one to many (
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|varchar(36)|[UUID](https://datatracker.ietf.org/doc/html/rfc4122) of version 4|identifier|random default, unique, not nullable|primary key| 
 |order_id|varchar(36)|[UUID](https://datatracker.ietf.org/doc/html/rfc4122) of version 4|identifier of corr order|no default, not nullable|foreign key (order.id); ON DELETE/UPDATE CASCADE| 
-|status|varchar(64)|"pending"/"completed"/"shipped"/"cancelled"|the status change of the order|not nullable|-| 
+|status|varchar(64)|"pending"/"preparing"/"ready for delivery"/"delivered"|the status change of the order|not nullable|-| 
 |updated_at|DateTime|-|the time, where the status change happened|default: current time, not nullable|-| 
 
 *Table Orderitem*
