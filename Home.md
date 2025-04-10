@@ -4,6 +4,6 @@
 |**Project title** |    |                       
 |Mikko Lempinen|         |                 
 |Lukas Hoffmann|                
-|Author 3 name|         |                   
+|Abu Roman|         |                   
 |Author 4 name|         |                               
 |Evaluation mode |      |                   
