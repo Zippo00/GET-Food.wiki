@@ -342,7 +342,7 @@ You must deploy the Wep API in environment similar to the one proposed in Exerci
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|Deployment|Mikko Lempinen|~20 hrs| 
 |||| 
 |||| 
 |||| 
