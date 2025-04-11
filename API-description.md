@@ -98,7 +98,7 @@ This section is important because it outlines the concepts that you will later i
 
 ---
 
-:pencil2: The API allows restaurants to manage their menus. Restaurant personnel can effortlessly keep their menus up-to-date on all clients, or other services using their menu through the API. E.g. a restaurant comes up with a new delicious recipe they wish to offer their customers. The restaurant can add this new food item to their menu through the API, including a description of the food and an image of the food.
+:pencil2: The API allows restaurants to manage their menus. Restaurant personnel can effortlessly keep their menus up-to-date on all clients, or other services, using their menu through the API. E.g. a restaurant comes up with a new delicious recipe they wish to offer their customers. The restaurant can add this new food item to their menu through the API, including a description of the food and an image of the food.
 
 
 The API additionally allows restaurants to keep track of the food order flow. A customer can place an order, and the restaurant personnel will receive a notification of a new pending order. The restaurant personnel can change the status of the order from pending to preparing when it is being prepared, and then change the status to "Ready for Delivery" and "Delivered" when the time comes. 
