@@ -145,7 +145,47 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 
 
-:pencil2: [OpenMenu API](https://openmenu.com/api/) offers a similar type of API. Without going too in depth into their services and taking a look at a specific API endpoint, [search](https://openmenu.com/api/docs/search.php), the API seems to be pure REST. This can be determined from the API description: “This is where it all starts by providing the results customers need for locating restaurants, menus and menu items. Search is unlike other APIs as we use our propriatry algorithms to generate a feed of interesting results.
+:pencil2: [OpenMenu API](https://openmenu.com/api/) offers a similar type of API. The OpenMenu API provides access to a database that contains details about different restaurants, meal ingredients, deals or specials for restaurants, ... etc. For example, if you want to search for a certain menu item or a restaurant in a specific location, you would use the "https://openmenu.com/api/v2/search.php?key=[API_KEY] + parameters" endpoint. 
+
+The API is pure REST, as it only allows users to fetch data from a database.
+
+For example, [this repository](https://github.com/hr-xmen/hr-xmen) uses OpenMenu API to fetch data from OpenMenu's database. I did not try to setup the client to see how the data is utilized, but this code snippet from the repository tells us that OpenMenu API is somehow involved:
+
+```
+module.exports = {
+  getMenuItems: (food, postal_code, country) => {
+    const options = {
+      method: 'GET',
+      url: 'https://openmenu.com/api/v2/search.php',
+      qs: {
+        key: process.env.OPENMENU_KEY,
+        s: food,
+        postal_code: postal_code,
+        country: country,
+        mi: 2,
+      },
+      useQuerystring: true,
+    };
+    return request(options)
+      .then((result) => {
+        if (JSON.parse(result).response.result.errors) {
+          throw JSON.parse(result).response.result.errors[0];
+        }
+        result = JSON.parse(result).response.result.items;
+        result = _.uniq(result, false, (item) => {
+          return item.address_1;
+        });
+        return result;
+      })
+      .catch((err) => {
+        throw `openmenu api: ${err}`;
+      })
+  },
+}
+```
+
+
+ Without going too in depth into their services and taking a look at a specific API endpoint, [search](https://openmenu.com/api/docs/search.php), the API seems to be pure REST. This can be determined from the API description: “This is where it all starts by providing the results customers need for locating restaurants, menus and menu items. Search is unlike other APIs as we use our propriatry algorithms to generate a feed of interesting results.
 It all starts from search.”. As well as by taking a look at the API parameters and  return values.
 
 ---
