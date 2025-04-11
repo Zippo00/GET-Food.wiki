@@ -267,7 +267,7 @@ You must provide an architecture diagram of the system ready for production depl
 
 ---
 
-:pencil2: *Add your diagram here*
+:pencil2: [[https://github.com/Zippo00/GET-Food/blob/main/wiki-content/imgs/GET-Food_prod_architecture.png]]
 
 ---
 
