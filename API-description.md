@@ -198,7 +198,7 @@ module.exports = {
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|DL1|Mikko Lempinen|~2hours| 
+|DL1|Mikko Lempinen|~4hours| 
 |||| 
 |||| 
 |||| 
