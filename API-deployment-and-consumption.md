@@ -287,7 +287,12 @@ List all components you are using and a description of the role and functionalit
 
 ---
 
-:pencil2: *Add your text here*
+:pencil2:
+
+Components for deployment:
+- Docker is used for containerizing the API (or client) into a easily deployable unit that can be deployed in nearly any environment. [Podman](https://podman.io/) is one alternative to Docker.
+- Gunicorn is used to serve the Flask API in a production environment. Alternatives are for example [uWSGI](https://uwsgi-docs.readthedocs.io/en/latest/) and [uvicorn](https://www.uvicorn.org/)
+- nginx - Nginx is used as a proxy server to handle the incoming HTTP traffic for the API (or client) for added efficiency and throughput. [Apache](https://httpd.apache.org/) is a popular alternative to Nginx
 
 ---
 
