@@ -188,7 +188,7 @@ This table links an order and it's items together. This is a many to one (n:1) r
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Design|Lukas Hoffmann|~4h| 
-|Implementation|Lukas Hoffmann|~26h| 
-|Wiki/Documentation|Lukas HOffmann|~5h| 
-|||| 
+|Implementation|Lukas Hoffmann|~21h| 
+|Wiki/Documentation|Lukas Hoffmann|~5h| 
+|DB Unit Tests|Lukas Hoffmann|6h| 
 |||| 
