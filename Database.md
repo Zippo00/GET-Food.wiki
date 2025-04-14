@@ -187,8 +187,8 @@ This table links an order and it's items together. This is a many to one (n:1) r
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
+|Design|Lukas Hoffmann|~4h| 
+|Implementation|Lukas Hoffmann|~26h| 
+|Wiki/Documentation|Lukas HOffmann|~5h| 
 |||| 
 |||| 
