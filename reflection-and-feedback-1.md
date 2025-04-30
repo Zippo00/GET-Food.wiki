@@ -67,7 +67,11 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 
-:pencil2: *Write here your text*
+:pencil2: I am writing this while there are some updates on the way for the API and client, so some might be implemented before the project is fully finished.
+
+- **Authentication**: At the time of writing this, we have not (yet?) implemented authentication systems for the client and the API. Both include actions that can be taken to cause damage to the database, which would be very problematic in the wild if the components could be accessed without strong authentication mechanics.
+- **Refactoring the API schema**: The API schema (first implementation of it) is a bit unnecessarily complex, and could benefit from a more coherent structure.
+- **A lot of minor improvements to the Client**: The UX can be improved on to make the experience of using the client more intuitive and easy for users.
 
 ---
 
