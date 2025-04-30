@@ -47,7 +47,7 @@ You can get a maximum of 5 points after completing the Analysis and Reflection s
 
 
 
-:pencil2: *Write the name of the student that wrote this section*
+:pencil2: Mikko Lempinen
 
 ---
 ## Future Work
@@ -87,7 +87,9 @@ Discuss in this section the things that you would have done differently if you s
 ---
 
 
-:pencil2: *Write here your text*
+:pencil2: Honestly, not much. I have developed and deployed web applications before, and I took this course mainly for the ECTs. To me the project was a success - a working prototype of an API, database connected to the API, and a client consuming the API. All deployed in the wild and functioning as expected. 
+
+Sure there are many things that could be improved, but were I to redo the project, in the scope of this course, I would do everything very similarly. 
 
 ---
 
@@ -108,7 +110,7 @@ Comment where you encountered the main difficulties while doing your project wor
 
 ---
 
-:pencil2: *Write here your text*
+:pencil2: My main issue was caused by lack of resources and a misjudgement. Mostly everything regarding the project I was already familiar with so no issues there, however, working full-time and taking courses can be stressful at times due to time limitations. The main issue I faced was with debugging the deployed client. There was a networking issue I spent hours trying to fix, only to find out later, after a good night's sleep, that I had missed some hardcoded IP addresses in the client's source code, that were from an earlier version of implementation.
 
 ---
 
@@ -128,7 +130,9 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: *Write here your text*
+:pencil2: Overall I really enjoyed the course. Only better way to learn than from a simulation of a real-world scenario is, in my opinion, being thrown into the real-world scenario. I think more courses should have a similar approach.
+
+I don't think this is news to anyone, but the Exercises definitely need some polishing. Personally I didn't bother much with them, but apparently some students had issues with some of them.
 
 ---
 
@@ -143,7 +147,7 @@ Make sincere comments about the course. How this course could be improved? What 
 ## Resources allocation
 |**Task** |**Estimated time**|
 |:------: |:----------------:|
-|||| 
+|Refl. & Feedback|~1hr|| 
 |||| 
 |||| 
 |||| 
