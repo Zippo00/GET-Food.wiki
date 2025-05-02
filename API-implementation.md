@@ -170,6 +170,14 @@ This section lists the additional features that will be graded as part of the AP
 
 </details>
 
+### Database Unit Tests
+
+---
+
+There is the possibility to run database unit tests, which cover most of the database code, except the population script, they check for foreign key and datatype constraints.
+
+---
+
 ### URL Converters
 
 <details>
