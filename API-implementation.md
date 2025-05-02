@@ -208,7 +208,7 @@ Write a short description of your JSON schemas, including key decision making fo
 
 ---
 
-:pencil2: *Write your text here*
+The Json Schemas and thei validation directly follow the implementation in the database and try to cover as many constraints as possible trhough th scheme validation. Specifically checking for the Type entered in the Json or allowing only values greater than 1 for quantity. The required section follows which values can and cannot be null
 
 ---
 
