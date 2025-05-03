@@ -199,7 +199,7 @@ module.exports = {
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |DL1|Mikko Lempinen|~4hours| 
-|||| 
+|DL1|Mohamed Al-Ajily|~4hours| 
 |||| 
 |||| 
 |||| 

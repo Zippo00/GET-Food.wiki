@@ -193,7 +193,6 @@ For all resources you must cover:
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
+|API implementation|Mohamed Al-Ajily|+10 hrs||||| 
 |||| 
 |||| 
