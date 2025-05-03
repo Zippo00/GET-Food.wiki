@@ -258,8 +258,8 @@ Explain your authentication scheme here. Describe the authentication requirement
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |API Unit Tests|Mikko Lempinen|~8 hrs| 
-|||| 
-|||| 
+|Json Schema Validation|Lukas Hoffmann|~1,5 hrs| 
+|Wiki Documentation|Lukas Hoffmann|0,5 hrs| 
 |||| 
 
 
