@@ -63,7 +63,11 @@ You must provide a description of the application. You must clarify which are th
 </details>
 
 ---
-:pencil2: *Write here your application description*
+Our client application is a web-based food ordering system for a restaurant, designed to make the ordering process easier for both customers and restaurant staff. The goal of the application is to let users view the restaurant menu, with food names, descriptions, prices, and images, and place orders from the menu.
+Customers can use the app from their phone or browser without needing to ask for a physical menu or wait for a waiter. This makes the experience faster and more convenient, especially for regular customers or during busy hours.
+The application uses a RESTful API that allows the restaurant to manage menu items (add, edit, delete) and track food orders. The API also supports uploading food images and changing the status of orders (like pending, preparing, ready, delivered), so restaurant staff can handle orders smoothly in real time.
+
+Client-site Example: Imagine Jack and Jill arrive at a restaurant and sit down at their table. Instead of waiting for a waiter to hand them a physical menu, they open the restaurant’s food ordering app on their smartphones. They browse the digital menu, which shows the names, descriptions, prices, and images of various dishes. Jack decides to order a chicken burger, and Jill opts for a vegetarian pizza.
 
 ---
 
