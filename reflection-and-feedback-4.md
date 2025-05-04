@@ -43,11 +43,11 @@ You can get a maximum of 5 points after completing the Analysis and Reflection s
 # Analysis and reflection
 
 ## Student name
----
 
 
 
-:pencil2: *Write the name of the student that wrote this section*
+
+**Abu Roman**
 
 ---
 ## Future Work
@@ -67,7 +67,7 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 
-:pencil2: *Write here your text*
+To improve Northern Light Restful API, the first step must be used on proper user authentication and authorization. Currently, there are no restrictions on who can access or change the menu element, which can lead to security risk or data manipulation. By adding role -based access (for example, administrator, employee and customer), we can ensure that only authorized personnel can only update the menu or display orders. Second, dealing with errors and improving API reactions will have great advantage for both developers and users. Clear and meaningful error messages - for example, indicating missing fields or invalid data types - can make troubleshooting easier and give rise to a smooth user experience. In addition, increasing the client application with useful features such as search and filter options will enable customers to do specific dishes or browse by a category such as vegetarian or dessert. Another valuable improvement will allow customers to save their favorite orders for future uses. This not only improves the feature of going back to users, but also encourages repeating purchases, which is beneficial for restaurant operations.
 
 ---
 
@@ -87,7 +87,7 @@ Discuss in this section the things that you would have done differently if you s
 ---
 
 
-:pencil2: *Write here your text*
+If I were to start the project again after completing this course, there are several things I would do differently based on what I’ve learned. As a frontend developer working with React.js, Tailwind CSS, and JavaScript, I now understand the importance of planning reusable components from the beginning. In the early stages, I wrote some repetitive codes for forms and commodity cards, which could have been simplified with well -structured reusable components. I also discovered that the value of separating concerns more effectively - keeping API logic outside the UI components by using dedicated utility or service files would have made the code cleaner and easier to manage. Another lesson is the importance of using loading states and error messages for better user experience, especially when API waits for reactions. In addition, I would have paid more attention to responsible design in this process to ensure that the app works perfectly in different screen sizes. Overall, the project helped me strengthen my skills in the front development and gave me an insight into the real-world collaboration, which would help me bring future projects more efficiently.
 
 ---
 
