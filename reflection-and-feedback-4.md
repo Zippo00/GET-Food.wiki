@@ -108,7 +108,7 @@ Comment where you encountered the main difficulties while doing your project wor
 
 ---
 
-:pencil2: *Write here your text*
+One of the most important difficulties I was working with CORS errors while connecting to the backend API. It took time to understand and fix it so that the frontend gets the data without issues. Another challenge was to upload photos as Base64. I first had to convert the image to Base64, to send it to API, and then later showed it back as a normal picture on the page. Also, handling and displaying data from the API required careful attention to make sure everything updated correctly. These parts were more complex, but they helped me understand how real apps work. Overall, the project gave me a good mix of learning through hands-on experience and problem solving, especially when dealing with real-world web application behavior.
 
 ---
 
@@ -128,7 +128,7 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: *Write here your text*
+This course helped me a lot to understand how frontend and backend collaborate in a real-world project. It was a great experience to create something from scratches. The project-based teaching method was the best part- it made this course more interesting and hands-on. One thing that could be better is giving more time and clear instructions for some of the exercises. I think flexibility was very useful with the deadline and it should not be changed. Overall, I liked the course and learned a lot about working in a team and making a real app.
 
 ---
 
@@ -143,7 +143,7 @@ Make sincere comments about the course. How this course could be improved? What 
 ## Resources allocation
 |**Task** |**Estimated time**|
 |:------: |:----------------:|
-|||| 
+|Writing|~2h|| 
 |||| 
 |||| 
 |||| 
