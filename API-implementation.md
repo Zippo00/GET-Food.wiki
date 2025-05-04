@@ -309,7 +309,7 @@ Explain your authentication scheme here. Describe the authentication requirement
 |API Unit Tests|Mikko Lempinen|~8 hrs| 
 |Json Schema Validation|Lukas Hoffmann|~1,5 hrs| 
 |Wiki Documentation|Lukas Hoffmann|0,5 hrs| 
-|Backend / API implementation|Mohamed Al-Ajily|+30 hrs|
+|Backend / API implementation|Mohamed Al-Ajily|0.5 hrs|
 |Wiki Documentation|Mohamed Al-Ajily|1 hrs| 
 
 
