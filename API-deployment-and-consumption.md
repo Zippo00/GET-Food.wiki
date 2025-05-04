@@ -94,8 +94,8 @@ In the use case diagram for our project, we will have two main actors:
 key functionalities provided by the system:
 
 * UC001-View Item: 
-   Description: Customers can view the restaurant's menu items along with descriptions, prices, and images.
-   API Resources Used:
+   * Description: Customers can view the restaurant's menu items along with descriptions, prices, and images.
+   * API Resources Used:
       *GET /items/ → Get all menu items
       *GET /images/ → Get all images
       *GET /items/{item_id} → Get single item
@@ -104,44 +104,44 @@ key functionalities provided by the system:
 
 
 * UC002-Make Order: 
-   Description: Customers can make orders from the view items based on their selection
-   API Resources Used:
+   * Description: Customers can make orders from the view items based on their selection
+   * API Resources Used:
       *POST /orders/ → Create a new order
       *POST /order-items/ → Add items to an order
 
 
 * UC003-Track Order Status: 
-   Description: Customers can track the status of their order (e.g., pending, preparing, ready for delivery, delivered)
-   API Resources Used:
+   * Description: Customers can track the status of their order (e.g., pending, preparing, ready for delivery, delivered)
+   *API Resources Used:
       * GET /order-status/{order_id} → Get status history for an order
       * GET /orders/{order_id} → Get order detail
 
 
 * UC004-Add Food: 
-   Description: Admin manage the menu by adding new items with name, price, description and item’s image.
-   API Resources Used:
+   * Description: Admin manage the menu by adding new items with name, price, description and item’s image.
+   * API Resources Used:
      * POST /items/ → Add new food item
      * POST /images/ → Upload item image
 
 
 * UC005-Modify Food: 
-    Description: This allows the admin to edit, or delete items from the restaurant menu as needed.
-    API Resources Used:
+    * Description: This allows the admin to edit, or delete items from the restaurant menu as needed.
+    * API Resources Used:
       * PUT /items/{item_id} → Edit food item
       * DELETE /items/{item_id} → Delete food item
 
 
 * UC006-Check Order: 
-   Description: Admin can check the orders made by customer.
-   API Resources Used:
+   * Description: Admin can check the orders made by customer.
+   * API Resources Used:
       * GET /orders/ → Get all orders
       * GET /order-items/{order_id}/items → Get items in a specific order
 
 
 
 * UC007-Update Order Status: 
-    Description: Admin can update the status of an order (e.g., from pending to preparing, then to ready for delivery, and finally to delivered).
-    API Resources Used:
+    * Description: Admin can update the status of an order (e.g., from pending to preparing, then to ready for delivery, and finally to delivered).
+    * API Resources Used:
       * POST /order-status/ → Update order status
 
 
