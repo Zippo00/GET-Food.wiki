@@ -66,8 +66,6 @@ Explain how you would improve your RESTful API and your client application. Try 
 ---
 Regarding the API, one thing you could do to improve it's functionality is implementing the additional features like server side caching or authentication, which are useful or even necessary for the API to be working when actually deployed in the Web. Another thing to consider is furthering the database, so that for example the ingredients or the recipe of an item can be fetched. This would result in more use cases, especially for the Restaurant.
 
-When looking at the client application, right now we only have a dummy client, which shows the same interface for costumers and restaurant owners, you could split this up visually so the interface becomes even cleaner and there is no confusion for users of the client.
-
 ---
 
 ## Lessons learnt
