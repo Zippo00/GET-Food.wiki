@@ -135,7 +135,19 @@ In this section it is your responsibility that your API handles requests correct
 </details>
 
 ---
-:pencil2: *Most important part of this section is completing the implementation. Write down here a short reflection on which are the main errors you have solved thanks to the functional tests.*
+Functional testing helped uncover several key issues in the API that were fixed as a result:
+
+- Missing field validation: Some endpoints didn't originally return proper error messages when required fields were missing. Functional tests confirmed that these now return 400 Bad Request.
+
+- Invalid base64 image input: Adding an image with malformed base64 data revealed weaknesses in validation logic, which was fixed after testing.
+
+- Duplicate entries: Attempting to add items with duplicate names initially passed silently. Thanks to tests, conflict handling was implemented and now correctly returns 409 Conflict.
+
+- Non-existent resource handling: Several endpoints returned unclear or inconsistent responses when accessing resources that didn’t exist. After testing, these now return consistent 404 Not Found errors.
+
+- Invalid UUIDs: Some endpoints didn’t properly handle malformed or invalid UUIDs. Functional tests helped identify and correct this by ensuring proper input parsing and validation.
+
+Overall, functional testing ensured correct status codes, robust error handling, and better input validation across the API.
 
 ---
 
@@ -154,7 +166,44 @@ Explain briefly how your API meets REST principles. Focus specially in these thr
 
 ---
 
-:pencil2: *Write your text here*
+Our API conforms to core REST principles in the following ways:
+
+Addressability
+Each resource in the system is accessible via a unique URL. This makes the resources addressable and easy to interact with via standard HTTP methods.
+
+Examples:
+
+- POST /orders/ – Create a new order
+
+- GET /order-items/<order_id>/items – Fetch all items linked to a specific order
+
+- GET /order-status/<order_id> – Retrieve the full status history for a given order
+
+Uniform Interface
+The API consistently uses HTTP methods to represent CRUD operations:
+
+- GET – Retrieve data (e.g., GET /orders/, GET /items/)
+
+- POST – Create resources (e.g., POST /order-items/)
+
+- PUT – Update resources (where implemented)
+
+- DELETE – Remove resources (e.g., DELETE /items/<item_id>)
+
+Filtering is also possible via query parameters:
+
+- GET /order-status/?status=delivered – Retrieve all orders with status “delivered”
+
+Statelessness
+Each API request is self-contained and includes all required information. The server does not store client session state between requests, which improves scalability and decouples the client from the server.
+
+POST /order-items/
+{
+  "order_id": "abc123",
+  "item_id": "xyz789",
+  "quantity": 2
+}
+This request includes all the necessary context to process it independently.
 
 ---
 
