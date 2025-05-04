@@ -92,13 +92,13 @@ In the use case diagram for our project, we will have two main actors:
 1.	Customer - The person who uses the application to view the menu and place an order.
 2.	Admin - The person who manages the restaurant's orders and menu items.
 key functionalities provided by the system:
-•	UC001-View Item: Customers can view the restaurant's menu items along with descriptions, prices, and images.
-•	UC002-Make Order: Customers can make orders from the view items based on their selection.
-•	UC003-Track Order Status: Customers can track the status of their order (e.g., pending, preparing, ready for delivery, delivered).
-•	UC004-Add Food: Admin manage the menu by adding new items with name, price, description and item’s image.
-•	UC005-Modify Food: This allows the admin to edit, or delete items from the restaurant menu as needed.
-•	UC006-Check Order: Admin can check the orders made by customer.
-•	UC007-Update Order Status: Admin can update the status of an order (e.g., from pending to preparing, then to ready for delivery, and finally to delivered).
+* UC001-View Item: Customers can view the restaurant's menu items along with descriptions, prices, and images.
+* UC002-Make Order: Customers can make orders from the view items based on their selection.
+* UC003-Track Order Status: Customers can track the status of their order (e.g., pending, preparing, ready for delivery, delivered).
+* UC004-Add Food: Admin manage the menu by adding new items with name, price, description and item’s image.
+* UC005-Modify Food: This allows the admin to edit, or delete items from the restaurant menu as needed.
+* UC006-Check Order: Admin can check the orders made by customer.
+* UC007-Update Order Status: Admin can update the status of an order (e.g., from pending to preparing, then to ready for delivery, and finally to delivered).
 
 
 ![use case (1)](https://github.com/user-attachments/assets/d8e65ce7-4f14-40c7-a3f5-853c7d92cc52)
