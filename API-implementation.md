@@ -274,7 +274,7 @@ Explain your caching decisions here. Include an explanation for every GET method
 
 ---
 
-:pencil2: *Write your text here*
+We chose not to implement caching in our application because the data involved—such as food availability, prices, and orders—is frequently updated and needs to reflect real-time changes. Implementing caching in such a dynamic environment could lead to stale or inconsistent data being served to users, which would negatively impact the ordering experience. Additionally, the application's current scale and performance requirements do not yet justify the complexity of adding and maintaining a caching layer.
 
 ---
 
