@@ -177,7 +177,7 @@ For all resources you must cover:
 ---
 
 
-:pencil2: <em>Link to Swagger API Documentations: http://<BACKEND_URL>/apidocs/ /em>
+:pencil2: <em>Link to Swagger API Documentations: http://<BACKEND_URL>/apidocs/
 
 
 ---
