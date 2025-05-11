@@ -223,7 +223,14 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 :pencil2: *Implement your client and include a few screenshots of the final version of the client to show that meets the requirements*
 
----
+![home page 1](https://github.com/user-attachments/assets/392a0308-a453-490c-b855-abbabd4ed642)
+![home page 2](https://github.com/user-attachments/assets/b233c13c-0465-4ff2-93b8-9293b72704d0)
+![add items](https://github.com/user-attachments/assets/879ad551-1fab-4e1e-af11-9624fe6c3744)
+![all orders](https://github.com/user-attachments/assets/655c0a02-e38c-47d9-a55e-5b1d5a1aa752)
+![order status](https://github.com/user-attachments/assets/7b25568d-bf13-4751-94a1-d5ecc810b1a0)
+![manage items 1](https://github.com/user-attachments/assets/6e460421-12e9-4ca5-8c21-d339f95ddc85)
+![manage items 2](https://github.com/user-attachments/assets/e29e8333-7275-4c10-a77a-bbbb3723fa86)
+
 
 
 # Auxiliary Service
