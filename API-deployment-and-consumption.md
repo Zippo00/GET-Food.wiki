@@ -113,8 +113,9 @@ key functionalities provided by the system:
 * UC003-Track Order Status: 
    * Description: Customers can track the status of their order (e.g., pending, preparing, ready for delivery, delivered)
    *API Resources Used:
+      * GET /orders/ → Get all orders
       * GET /order-status/{order_id} → Get status history for an order
-      * GET /orders/{order_id} → Get order detail
+      * GET /order-items/{order_id} → Get items in a specific order
 
 
 * UC004-Add Food: 
@@ -135,7 +136,7 @@ key functionalities provided by the system:
    * Description: Admin can check the orders made by customer.
    * API Resources Used:
       * GET /orders/ → Get all orders
-      * GET /order-items/{order_id}/items → Get items in a specific order
+      * GET /order-items/{order_id} → Get items in a specific order
 
 
 
