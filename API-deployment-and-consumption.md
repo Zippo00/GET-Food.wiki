@@ -169,7 +169,8 @@ Draw a diagram of the client layout. Students can use any software they want to 
 
 ---
 
-:pencil2: *Add your diagrams here*
+![WhatsApp Image 2025-05-11 at 5 04 43 AM (1)](https://github.com/user-attachments/assets/796c2f30-be87-49a6-b2e3-709ad657e1e1)
+
 
 ---
 
@@ -189,7 +190,8 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 ---
 
-:pencil2: *Add your diagrams here*
+![WhatsApp Image 2025-05-11 at 5 04 43 AM](https://github.com/user-attachments/assets/d6af5f90-9fc0-4b79-ba0d-9ff31cb71a5f)
+
 
 ## Client implementation
 
