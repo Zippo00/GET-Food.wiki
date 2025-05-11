@@ -417,6 +417,6 @@ You must deploy the Wep API in environment similar to the one proposed in Exerci
 |:------: |:----------:|:----------------:|
 |Deployment|Mikko Lempinen|~20 hrs| 
 |Overall Project Management during the project|Mikko Lempinen|∞ (made sure the project got done, did not keep track of time)| 
-|Work on Frontend and System design|Abu Roman|~45 hrs|  
+|Work on Frontend and Design Flow Design|Abu Roman|~45 hrs|  
 |||| 
 |||| 
