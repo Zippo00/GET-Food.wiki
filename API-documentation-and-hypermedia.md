@@ -61,7 +61,7 @@ Include a state diagram of your application, with all the application states. Ea
 
 ---
 
-:pencil2: *Draw here your state machine diagram*
+:pencil2: [[https://github.com/Zippo00/GET-Food/blob/main/wiki-content/imgs/get-food-d4.png]]
 
 ---
 ## Hypermedia implementation 
